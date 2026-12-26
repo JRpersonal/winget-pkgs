@@ -1,0 +1,15 @@
+# Created with komac v2.16.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: JRpersonal.STReborn
+PackageVersion: 1.24.0
+InstallerType: portable
+Commands:
+- streborn
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/JRpersonal/streborn/releases/download/v1.24.0/STR-Windows.exe
+  InstallerSha256: 47A88E45A5874AED5E14E8E609E8479473773BA9E5CD4129E3056E2FE6E83C79
+ManifestType: installer
+ManifestVersion: 1.12.0
